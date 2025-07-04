@@ -1,0 +1,17 @@
+export default Image = {
+  AsanHisabLogo: require('../Asan-hisab-logo.png'),
+  BackgroundImage: require('../backgroundImage.png'),
+  CashInOut: require('../Cash-InOut.png'),
+  CashBook: require('../CashBook.png'),
+  GenerateInvoice: require('../Generate-invoice.png'),
+  OnBoardingScreensBackgroundImage: require('../OnBoarding-Screens-Background-image.jpg'),
+  RecordExpense: require('../Record-Expense.png'),
+  RecordIncome: require('../Record-Income.png'),
+  Register: require('../Register.png'),
+  Reports: require('../Reports.png'),
+  TillAuthBackground: require('../Splash-Screen-Bg.png'),
+  UserImage: require('../User-Image.jpg'),
+  AuthScreensBackground: require('../Auth-Screens-Bg.png'),
+  RegisterBackgroundImage: require('../Register-Background.png'),
+  Vendor: require('../vendor.jpg'),
+};
